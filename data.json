@@ -1,0 +1,15 @@
+[
+    {
+    "provider_npi": 67899,
+    "D0120": {
+      "provider_fee": 123,
+      "member_fee": 234,
+      "allowed_fee": 345
+    },
+    "D2140": {
+      "provider_fee": 123,
+      "member_fee": 234,
+      "allowed_fee": 345
+    }
+  }
+]
